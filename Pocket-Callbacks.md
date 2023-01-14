@@ -32,7 +32,19 @@ Function executed when a custom note is missed.
 
 **function OnPushTrigger()**
 
-Function executed when the A or B button is pressed.
+If a and b is pressed
+
+But if you want something to happen seperately when you press a, or b then,
+
+Do Function onPushTrigger(num)
+
+num - a or b button
+
+Example:
+
+Function onPushTrigger(num)
+      if num == 'A' then
+      --triggered when a is pressed
 
 **function FrameUpdate()**
 
